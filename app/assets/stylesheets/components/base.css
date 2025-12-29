@@ -1,0 +1,32 @@
+@theme static {
+  --screen-xxs: 320px;
+  --screen-xs: 480px;
+
+  --container-max-width-xxs: 320px;
+  --container-max-width-xs: 480px;
+
+  --min-width-128: 32rem;
+  --height-5p25: 5.25rem;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, system-ui, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-monospace: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  --font-brand-serif: "Mendl Serif", serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-base-minus: 0.9375rem;
+  --font-size-base-plus: 1.0625rem;
+}
+
+@layer base {
+  html,
+  body,
+  #map {
+    height: 100%;
+    margin: 0;
+    background-color: #fff;
+  }
+}
