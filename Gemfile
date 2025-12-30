@@ -5,7 +5,7 @@ gem "bootsnap", "~> 1.20", require: false
 gem "cssbundling-rails", "~> 1.4"
 gem "jbuilder", "~> 2.14"
 gem "jsbundling-rails", "~> 1.3"
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.6"
 gem "propshaft", "~> 1.3"
 gem "puma", ">= 7.1"
 gem "rails", "~> 8.0"
