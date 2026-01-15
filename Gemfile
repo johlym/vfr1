@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 gem "aws-sdk-s3", "~> 1.209"
-gem "bootsnap", "~> 1.20", require: false
+gem "bootsnap", "~> 1.21", require: false
 gem "cssbundling-rails", "~> 1.4"
 gem "jbuilder", "~> 2.14"
 gem "jsbundling-rails", "~> 1.3"
